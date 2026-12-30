@@ -1,0 +1,36 @@
+body {
+font-family: Arial;
+background-color: aliceblue;
+margin: 20px;
+}
+
+h1 {
+color: navy;
+}
+
+h2 {
+color: darkslategray;
+}
+
+table {
+width: 100%;
+border-collapse: collapse;
+background: white;
+}
+
+th {
+background: navy;
+color: white;
+padding: 12px;
+}
+
+td {
+padding: 10px;
+text-align: center;
+border: 1px solid gray;
+}
+
+a {
+color: blue;
+padding: 5px;
+}
